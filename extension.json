@@ -7,7 +7,7 @@
 	"license-name": "GPL-2.0-or-later",
 	"type": "parserhook",
 	"requires": {
-		"MediaWiki": ">= 1.43"
+		"MediaWiki": ">= 1.46"
 	},
 	"MessagesDirs": {
 		"QuizExtension": [
@@ -33,8 +33,7 @@
 		"remoteExtPath": "Quiz/modules"
 	},
 	"Hooks": {
-		"ParserFirstCallInit": "main",
-		"ParserAfterTidy": "main"
+		"ParserFirstCallInit": "main"
 	},
 	"HookHandlers": {
 		"main": {
